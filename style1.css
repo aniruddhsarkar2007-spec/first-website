@@ -1,0 +1,15 @@
+.sc{
+    height: 100vh;
+    width: 100%;
+    background-image: url(hero-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.feane{
+    color: white;
+    font-style: italic;
+    padding-left: 20px;
+    padding-top: 30px;
+    font-size: 40px;
+}
